@@ -9,7 +9,7 @@ metadata:
 spec:
   parentRefs:
     - name: main-gateway
-      namespace: envoy-gateway-system
+      namespace: default
   hostnames:
     - "ollama.holm.chat"
   rules:
@@ -33,7 +33,7 @@ metadata:
 spec:
   parentRefs:
     - name: main-gateway
-      namespace: envoy-gateway-system
+      namespace: default
   hostnames:
     - "bookforge.holm.chat"
   rules:

@@ -7,7 +7,8 @@ Helm chart that exposes services running on the Lenovo bare-metal server (192.16
 | Service | Port | Description |
 |---------|------|-------------|
 | Ollama | 11434 | AI inference with 14+ models |
-| BookForge | 8080 | Flask book generation app |
+
+BookForge has been migrated in-cluster (managed via cmd-api/k8s-manifests/bookforge).
 
 ## Install
 

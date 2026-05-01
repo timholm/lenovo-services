@@ -8,7 +8,7 @@ ollama:
   nodePort: 31434
 
 bookforge:
-  enabled: true
+  enabled: false  # Migrated in-cluster, see cmd-api/k8s-manifests/bookforge
   port: 8080
   nodePort: 30808
 
